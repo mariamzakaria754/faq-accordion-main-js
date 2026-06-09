@@ -1,0 +1,57 @@
+/*Start CSS Reset */
+* {
+  margin: 0;
+  padding: 0;
+  font: inherit;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+a {
+  color: inherit;
+  display: inline-block;
+}
+
+button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  border: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+/* End CSS Reset */
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("./assets/images/background-pattern-desktop.svg");
+  width: 100vw;
+
+  height: auto;
+}
+.bg-top {
+  background-image: url("./assets/images/background-pattern-desktop.svg");
+}
+
+.container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.attribution {
+  font-size: 11px;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}

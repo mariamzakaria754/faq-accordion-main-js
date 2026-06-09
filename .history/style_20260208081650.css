@@ -1,0 +1,62 @@
+/*Start CSS Reset */
+* {
+  margin: 0;
+  padding: 0;
+  font: inherit;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+a {
+  color: inherit;
+  display: inline-block;
+}
+
+button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  border: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+/* End CSS Reset */
+
+body {
+}
+.bg-top {
+  background-image: url("./assets/images/background-pattern-desktop.svg");
+  height: 40vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.bg-bottom {
+  height: 60vh;
+  background-color: hsl(275, 100%, 97%);
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.faq-card {
+  background-color: hsl(0, 100%, 100%);
+  /* width: 40rem; */
+}
+.attribution {
+  font-size: 11px;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}

@@ -1,0 +1,137 @@
+/*Start CSS Reset */
+* {
+  margin: 0;
+  padding: 0;
+  font: inherit;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+a {
+  color: inherit;
+  display: inline-block;
+}
+
+button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  border: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+/* End CSS Reset */
+
+.container {
+  font-size: 1rem;
+  font-family: "Work Sans";
+}
+.bg-top {
+  background-image: url("./assets/images/background-pattern-desktop.svg");
+  height: 40vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  z-index: -1;
+}
+.bg-bottom {
+  z-index: -1;
+  height: 60vh;
+  background-color: hsl(275, 100%, 97%);
+}
+
+.faq-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  background-color: hsl(0, 100%, 100%);
+  padding: 2rem 3rem;
+  border-radius: 1rem;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 40rem;
+  height: auto;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 20px 40px hsla(292, 16%, 49%, 0.6);
+}
+.title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  padding-bottom: 1rem;
+}
+.star-img {
+  width: 3rem;
+}
+.heading {
+  color: hsl(292, 42%, 14%);
+  font-size: 4rem;
+  font-weight: bold;
+  padding: 1rem;
+}
+.faq-lists {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+.faq-item {
+  display: flex;
+  flex-direction: column;
+
+  border-bottom: 1px solid #eee;
+}
+.faq-item:nth-of-type(4) {
+  border-bottom: none;
+}
+.question {
+  display: flex;
+  color: hsl(292, 42%, 14%);
+  font-size: 1.2rem;
+  font-weight: bold;
+  align-items: center;
+  width: 400px;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  cursor: pointer;
+}
+.question:hover {
+  color: hsl(292, 100%, 50%);
+}
+.icon {
+  width: 2rem;
+}
+.answer {
+  color: hsl(292, 16%, 49%);
+
+  margin-bottom: 2rem;
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition:
+    max-height 0.4s ease,
+    opacity 0.4s ease;
+
+  line-height: 1.6;
+}
+.faq-item.active .answer {
+  max-height: 300px;
+  opacity: 1;
+}
+.attribution {
+  font-size: 11px;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}

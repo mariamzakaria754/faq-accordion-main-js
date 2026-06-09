@@ -1,0 +1,87 @@
+/*Start CSS Reset */
+* {
+  margin: 0;
+  padding: 0;
+  font: inherit;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+a {
+  color: inherit;
+  display: inline-block;
+}
+
+button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  border: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+/* End CSS Reset */
+
+.container {
+  font-size: 1rem;
+  font-family: "Work Sans";
+}
+.bg-top {
+  background-image: url("./assets/images/background-pattern-desktop.svg");
+  height: 40vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  z-index: -1;
+}
+.bg-bottom {
+  z-index: -1;
+  height: 60vh;
+  background-color: hsl(275, 100%, 97%);
+}
+
+.faq-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  background-color: hsl(0, 100%, 100%);
+  padding: 3rem;
+  position: absolute;
+  top: 45%;
+  left: 50%;
+  width: 45rem;
+  height: auto;
+  transform: translate(-50%, -50%);
+}
+.title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  padding: 2rem 0;
+}
+.star-img {
+  width: 3rem;
+}
+.heading {
+  color: hsl(292, 42%, 14%);
+  font-size: 4rem;
+  font-weight: bold;
+}
+
+.attribution {
+  font-size: 11px;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}

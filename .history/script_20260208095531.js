@@ -1,0 +1,1 @@
+const faqItems = document.querySelectorAll(".");
